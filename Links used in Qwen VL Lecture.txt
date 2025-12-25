@@ -1,0 +1,5 @@
+Links used in this lecture:
+
+https://www.researchgate.net/publication/345830022/figure/fig1/AS:957640024793088@1605330582266/A-sample-prescription-containing-handwritten-texts-over-the-printed-lines_Q320.jpg
+
+https://www.kaggle.com/datasets/mehaksingal/illegible-medical-prescription-images-dataset

@@ -1,0 +1,3 @@
+If you want the proprietary drivers and are facing issue installing them, than you can go through this thread to find a solution
+
+https://forums.developer.nvidia.com/t/cant-get-nvidia-driver-to-work-on-deabian-13-rt-laptop/353618/11
